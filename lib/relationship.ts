@@ -6,7 +6,7 @@ export const ANNIVERSARY = (() => {
     const t = new Date(fromEnv).getTime();
     if (!Number.isNaN(t)) return t;
   }
-  return new Date("2024-06-15T12:00:00Z").getTime();
+  return new Date("2025-10-04T15:30:00Z").getTime();
 })();
 
 export type Elapsed = {
