@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import Starfield from "@/components/Starfield";
 import RelationshipTimer from "@/components/RelationshipTimer";
@@ -51,12 +52,13 @@ export default function Page() {
           transition={{ duration: 0.9, delay: 1 }}
           className="mt-12"
         >
-          <button
-            type="button"
-            className="bg-accent glow-emerald-strong text-void rounded-full px-8 py-4 font-sans text-sm font-semibold uppercase tracking-[0.16em] transition-transform duration-300 hover:scale-[1.04] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+          <Link
+            href="/universe"
+            prefetch={false}
+            className="inline-block bg-accent glow-emerald-strong text-void rounded-full px-8 py-4 font-sans text-sm font-semibold uppercase tracking-[0.16em] transition-transform duration-300 hover:scale-[1.04] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
           >
             Enter Our Universe
-          </button>
+          </Link>
         </motion.div>
       </div>
 
